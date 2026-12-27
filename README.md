@@ -1,60 +1,44 @@
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&duration=3000&color=1E90FF&vCenter=true&width=650&lines=Hi+there+👋+I'm+Amirreza+Salehi;Backend+%26+Systems+Enthusiast)
 
 
-🎓 Computer Engineering student at  
+🎓 Computer Engineering student at
 **Amirkabir University of Technology (Tehran Polytechnic)**
 
-💻 Interested in backend development, Java ecosystem, and system-level concepts  
-🚀 Currently improving skills in Docker and software architecture
-
----
-<h3>My GitHub contributions summary</h3>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=amirrezasalehi1385&theme=dark&ring=fb4362&file=fb4362&currStreakNum=fb4362&currStreakLabel=fb4362&hide_border=true)](https://git.io/streak-stats)
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=amirrezasalehi1385&hide_border=true&show_icons=true&bg_color=151515&title_color=fb4362&icon_color=fb4362&text_bold=false&text_color=9e9e9e)
+💻 Interested in backend development, Java ecosystem, and system-level concepts
+🚀 Currently improving my skills in Docker and software architecture
 
 ---
 
-## 💡 Core Programming Languages
-
-<p>
-  <img alt="C" src="https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/-Java-F89820?style=flat-square&logo=java&logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="Adobe Photoshop" src="https://img.shields.io/badge/-Adobe%20Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
-
----
-
-## 🛠 Tools & IDEs
-
-<p>
-  <img alt="VSCode" src="https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
-  <img alt="CLion" src="https://img.shields.io/badge/-CLion-000000?style=flat-square&logo=clion&logoColor=white" />
-  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white" />
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Postman" src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-</p>
+### 📊 GitHub Contributions
 
 
----
-
-## 🎨 Design Tools
-
-<p>
-  <img alt="Adobe Illustrator" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg" width="30" /> 
-  <img alt="Adobe Photoshop" src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" width="30" />
-</p>
 
 
 
 ---
 
-## 🌍 Languages
+### 💡 Programming Languages
 
-- **Persian** – Native  
-- **English** – B2 (High-level proficiency)  
-- **German** – Currently learning
+\<p align="left">
+&#x20; \<img alt="C" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg)"/>
+&#x20; \<img alt="Java" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg)"/>
+&#x20; \<img alt="Python" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg)"/>
+&#x20; \<img alt="HTML5" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"/>
+\</p>
+
+### 🛠 Tools & Technologies
+
+\<p align="left">   \<img alt="Docker" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg)"/>   \<img alt="Git" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg)"/>   \<img alt="Linux" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg)"/>   \<img alt="VS Code" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg)"/>   \<img alt="CLion" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clion/clion-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clion/clion-original.svg)"/>   \<img alt="IntelliJ IDEA" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg)"/>   \<img alt="Postman" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg)"/> \</p>
+
+### 🎨 Design Tools
+
+\<p align="left">   \<img alt="Adobe Illustrator" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg)"/>   \<img alt="Adobe Photoshop" height="35" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg)"/> \</p>
+
+---
+
+### 🌍 Languages
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Persian-Native-2E8B57?style=for-the-badge](https://img.shields.io/badge/Persian-Native-2E8B57?style=for-the-badge)" alt="Persian"/>
+&#x20; \<img src="[https://img.shields.io/badge/English-B2-1E90FF?style=for-the-badge](https://img.shields.io/badge/English-B2-1E90FF?style=for-the-badge)" alt="English"/>
+&#x20; \<img src="[https://img.shields.io/badge/German-Learning-FFD700?style=for-the-badge](https://img.shields.io/badge/German-Learning-FFD700?style=for-the-badge)" alt="German"/>
+\</p>
